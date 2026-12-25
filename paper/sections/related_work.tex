@@ -1,0 +1,20 @@
+\section{Related Work}\label{sec:related}
+% DRAFT. Written from abstracts and metadata; read each paper in full before submission.
+
+\subsection{Onboard machine learning for disaster detection}
+CubeSats have long been assessed as Earth observation platforms~\cite{selva2012cubesateo}, and $\Phi$-Sat-1 demonstrated a deep neural network onboard an Earth observation satellite~\cite{giuffrida2022phisat1}. For floods, \citet{mateogarcia2021worldfloods} introduced the WorldFloods dataset and showed that lightweight segmentation models run on $\Phi$-Sat-1 accelerator hardware. A later in-orbit demonstration produced flood maps onboard and uplinked a retrained model~\cite{mateogarcia2023inorbit}. RaV{\AE}n detects changes caused by several hazard types without labels~\cite{ruzicka2022ravaen}, and STTORM-CD improves on it for floods~\cite{herec2026sttormcd}.
+
+For fires, \citet{azami2021kitsune} integrated a wildfire image classifier into the KITSUNE 6U CubeSat and reported ground tests, while \citet{lu2024kanyini} evaluated smoke detection for the Kanyini mission on an emulator. Much of this evidence therefore comes from ground hardware rather than from orbit. These systems also process data on individual satellites and focus on detecting events that have already begun.
+
+\subsection{Distributed learning in satellite constellations}
+Orbital edge computing moves processing from the ground to nanosatellite constellations~\cite{denby2020orbitaledge}. Federated learning extends this to training. Satellites share model updates instead of images, but contact with ground stations is intermittent. Existing work addresses this with aggregation over intra-orbit inter-satellite links~\cite{razmi2022onboardfl,razmi2024onboardfl}, intra-plane propagation with sink satellite scheduling~\cite{elmahallawy2023fedleo}, offloading-assisted decentralized training~\cite{zhai2024fedleo}, and scheduling that accounts for staleness and idleness~\cite{so2022fedspace}. OrbitalBrain balances data transfer, aggregation and local training under power and bandwidth limits~\cite{chabra2026orbitalbrain}. CroSatFL reduces ground communication by using laser inter-satellite links~\cite{yang2026crosatfl}, and a recent preprint matches model depth to satellite capability in a simulated wildfire case~\cite{puppala2026fnhfl}.
+
+\subsection{Satellite Internet of Things for disaster management}
+The Internet of Things has been surveyed for disaster management~\cite{ray2017iotdisaster}, as have the satellite technologies that connect remote devices~\cite{centenaro2021satiot,fraire2019dtsiot}. Closest to our setting, \citet{fernandez2021loradisaster} study ground sensors that trigger spaceborne instruments on demand for natural disaster monitoring. \citet{han2024cooperativefl} consider federated learning shared between ground devices and satellites.
+
+\subsection{From detection to prediction}
+Machine learning has been applied to forecasting floods in ungauged watersheds~\cite{nearing2024floods}, next-day wildfire spread~\cite{huot2022ndws} and wildfire danger~\cite{kondylatos2022wildfire}. The TROPICS mission was designed to observe tropical cyclones with a CubeSat constellation~\cite{blackwell2018tropics}. Cooperative onboard agents have been proposed to combine evidence into early warnings, with a proof of concept on an engineering model~\cite{mousist2026beyonddetection}.
+
+\subsection{Research gap}
+% Working hypothesis, NOT yet established: confirm by reading the full papers and filling in the comparison table.
+\todo{Confirm the gap: onboard inference, federated training over inter-satellite links, ground sensor fusion and hazard prediction appear to be studied mostly in isolation. Add a comparison table with these four columns.}

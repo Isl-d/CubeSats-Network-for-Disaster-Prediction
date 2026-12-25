@@ -1,0 +1,20 @@
+Papers
+	•	AI-Powered CubeSat System for Real-Time Flood Detection and Predictive Modeling - It builds three CubeSat prototypes running a CNN that detects floods at 92% accuracy and sends flood maps down within 10 minutes.
+	•	Towards global flood mapping onboard low cost satellites with machine learning - It shows CubeSats can map floods onboard and downlink small flood masks instead of raw images.
+	•	RaVÆn: unsupervised change detection of extreme events using ML on-board satellites - It flags changed areas (floods, fires, landslides, hurricanes) onboard without needing event-specific labels.
+	•	STTORM-CD: disaster monitoring onboard satellites using change detection - It improves onboard flood change detection by about 35 points over RaVAEn.
+	•	Kanyini onboard smoke detection - It detects bushfire smoke on a 6U CubeSat, reported 500× faster than ground processing.
+	•	KITSUNE onboard wildfire CNN - It runs small CNNs on a 6U CubeSat to classify wildfire images in orbit.
+	•	On-board Federated Learning for Satellite Clusters with Inter-Satellite Links - It trains one shared model across a constellation by passing updates over inter-satellite links.
+	•	FedLEO: Federated Learning in LEO Constellations - It speeds up satellite federated learning by passing models within an orbital plane to one ground-facing satellite.
+	•	Cooperative FL over Ground-to-Satellite Integrated Networks - It splits model training between ground devices and satellites for disaster prediction in remote regions.
+	•	OrbitalBrain - It trains models directly inside an Earth-observation constellation to avoid long downlink delays.
+	•	CroSatFL - It saves energy in satellite federated learning by grouping satellites into laser-linked clusters.
+	•	FN-HFL: Heterogeneous FL for Orbital Edge Intelligence - It handles satellites with very different compute power, with a wildfire detection case study.
+	•	Beyond detection: cooperative multi-agent reasoning for onboard EO crisis response - It uses onboard AI agents that raise an early warning and merge evidence into one fire or flood alert.
+Datasets
+	•	WorldFloods v2 - It gives 509 Sentinel-2 satellite images paired with flood masks (free, ~76 GB).
+	•	RaVÆn dataset - It gives Sentinel-2 time series of floods, landslides, wildfires and hurricanes labeled for change detection.
+	•	STTORM-CD-Floods - It gives flood change-detection images with labels designed for onboard testing.
+	•	NASA TROPICS - It gives hourly CubeSat microwave data on tropical cyclones: temperature, moisture, rain rate and storm intensity.
+	•	PlanetScope (Education & Research program) - It gives imagery from Planet's Dove CubeSats, free with a university email.

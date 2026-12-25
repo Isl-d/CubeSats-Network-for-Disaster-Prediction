@@ -1,0 +1,23 @@
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.spl
+*.run.xml
+*-blx.bib
+paper/build/
+# OS / editors
+.DS_Store
+.vscode/
+# Data (never commit raw datasets)
+data/
+*.tif
+*.nc
+*.h5
+paper/*.pdf

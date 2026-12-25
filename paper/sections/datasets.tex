@@ -1,0 +1,25 @@
+\section{Datasets}\label{sec:datasets}
+% Candidate set. Full survey, licences and links: datasets/DATASETS.md
+\Cref{tab:datasets} lists the candidate public datasets. \todo{Reduce to the datasets actually used and describe the splits.}
+
+\begin{table}[htbp]
+\centering
+\caption{Candidate datasets and their intended role.}\label{tab:datasets}
+\vspace{4pt}
+\footnotesize
+\begin{tabular}{@{}llll@{}}
+\toprule
+Dataset & Hazard & Data & Role \\
+\midrule
+WorldFloods v2~\cite{portalesjulia2023worldfloodsv2} & Flood & Sentinel-2 & Detection \\
+Kuro Siwo~\cite{bountos2024kurosiwo} & Flood & Sentinel-1 radar & Detection \\
+Sen2Fire~\cite{xu2024sen2fire} & Wildfire & Sentinel-2 and 5P & Detection \\
+Landslide4Sense~\cite{ghorbanzadeh2022landslide4sense} & Landslide & Sentinel-2, terrain & Detection \\
+TROPICS~\cite{nasa2023tropics03l1b} & Tropical cyclone & CubeSat microwave & Prediction input \\
+IBTrACS~\cite{knapp2010ibtracs,gahtan2024ibtracs} & Tropical cyclone & Best tracks & Prediction labels \\
+ERA5~\cite{hersbach2020era5} & Multiple & Reanalysis & Prediction input \\
+USGS Water Data~\cite{usgs2026nwis} & Flood & River gauges & Ground sensors \\
+CelesTrak~\cite{kelso2026celestrak} & -- & Orbital elements & Simulation \\
+\bottomrule
+\end{tabular}
+\end{table}

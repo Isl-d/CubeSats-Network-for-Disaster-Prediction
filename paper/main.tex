@@ -1,0 +1,85 @@
+%% CubeSats Network for Disaster Prediction
+%% Elsevier elsarticle template (target: special issue "IoT in disaster management")
+%% Build:  cd paper && latexmk main.tex   (or upload the repo to Overleaf, main file = paper/main.tex)
+
+\documentclass[preprint,12pt]{elsarticle}
+% EAAI requires a single-column manuscript: keep `preprint` (do NOT switch to twocolumn).
+
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{siunitx}
+\usepackage{xcolor}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+\usepackage[capitalise]{cleveref}
+
+\graphicspath{{figures/}}
+
+% Author-facing TODO marker (remove before submission)
+\newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
+
+% Special issue "IoT in Disaster Management" (VSI: EAAI_IoT Disaster Mgmt) -- confirm on the official page.
+% EAAI desk-reject rules: single-column manuscript; abstract must state the AI contribution AND the engineering
+% application; no undefined acronyms in title/abstract; validation on public datasets.
+\journal{Engineering Applications of Artificial Intelligence}
+
+\begin{document}
+
+\begin{frontmatter}
+
+\title{CubeSats Network for Disaster Prediction}
+% Possible subtitle once the method is fixed: "Federated Onboard Learning over Inter-Satellite Links and Ground Sensors"
+% (no undefined acronyms such as IoT in the title).
+
+\author[inst1]{Islambek Daiyn\corref{cor1}}
+\ead{author@university.edu} % TODO: real email
+\author[inst1]{Professor Name} % TODO
+
+\cortext[cor1]{Corresponding author}
+% TODO: fill in affiliation (front-matter macros cannot contain \todo)
+\affiliation[inst1]{organization={Department},
+            addressline={University},
+            city={City},
+            country={Country}}
+
+\begin{abstract}
+\input{sections/abstract}
+\end{abstract}
+
+\begin{keyword}
+CubeSat \sep satellite constellation \sep disaster prediction \sep onboard machine learning \sep federated learning \sep inter-satellite links \sep Internet of Things
+\end{keyword}
+
+\end{frontmatter}
+
+\input{sections/introduction}
+\input{sections/related_work}
+\input{sections/system_architecture}
+\input{sections/methodology}
+\input{sections/datasets}
+\input{sections/experiments}
+\input{sections/results}
+\input{sections/discussion}
+\input{sections/conclusion}
+
+\section*{CRediT authorship contribution statement}
+\todo{Fill in per Elsevier CRediT taxonomy.}
+
+\section*{Declaration of competing interest}
+% Each author must confirm this statement before submission.
+The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.
+
+\section*{Data availability}
+\todo{State datasets used (all public, see Section~\ref{sec:datasets}) and code repository link.}
+
+\section*{Declaration of generative AI use}
+\todo{Elsevier asks authors to disclose generative AI use in preparing the manuscript. Check the current wording in the Guide for Authors.}
+
+% Reference style is unconfirmed. If the Guide for Authors asks for author-year, add the class option
+% `authoryear` and switch to elsarticle-harv.
+\bibliographystyle{elsarticle-num-names}
+\bibliography{../references/references}
+
+\end{document}
